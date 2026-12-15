@@ -1,6 +1,6 @@
 <div align="center">
 
-<kbd>&nbsp;🟢&nbsp; open to internships &nbsp;</kbd>
+<img src="assets/hero.png" width="100%" alt="3D render: a glowing lime sphere orbiting above a perspective grid, with stacked glass search-result plates labelled index">
 
 # Rakesh Mali
 
