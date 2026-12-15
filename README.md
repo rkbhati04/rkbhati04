@@ -6,7 +6,7 @@
 
 **IT undergrad at IIIT Allahabad. I build search tools, grounded AI and full-stack apps — then ship them in public.**
 
-[Email](mailto:rkbhat0105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rakesh-mali-6b9173306/) · [GitHub](https://github.com/rkbhati04)
+[Email](mailto:rkbhat0105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rakesh-mali-6b9173306/)
 
 </div>
 
