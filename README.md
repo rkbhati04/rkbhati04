@@ -57,8 +57,6 @@ I like problems where the answer has to be **correct, fast, or both** — retrie
 
 ### NexusRAG — ask your documents
 
-<a href="https://github.com/rkbhati04/NexusRAG"><img src="assets/nexusrag-frame.png" width="100%" alt="NexusRAG chat interface with document upload and agent mode"></a>
-
 Ask questions about your own PDFs, docs or notes and get answers with the exact passages and page numbers they came from. It finds the relevant parts of your files first, then answers from them — and says when the answer isn't there.
 
 `Python` `FastAPI` `LangChain` `ChromaDB` `React`
@@ -67,8 +65,6 @@ Ask questions about your own PDFs, docs or notes and get answers with the exact 
 
 ### TraceBack — lost and found
 
-<a href="https://trace-back-one.vercel.app/"><img src="assets/traceback-frame.png" width="100%" alt="TraceBack lost and found homepage"></a>
-
 A lost-and-found board for a campus. People post items they lost or found, claim them, and an admin approves the handover. Accounts, image uploads and claims are handled end to end.
 
 `React 19` `Spring Boot` `PostgreSQL` `Supabase` `JWT`
@@ -76,8 +72,6 @@ A lost-and-found board for a campus. People post items they lost or found, claim
 **[Live](https://trace-back-one.vercel.app/) · [Code](https://github.com/rkbhati04/TraceBack)**
 
 ### FlashSearch — fast full-text search
-
-<a href="https://flashsearch.onrender.com/"><img src="assets/flashsearch-frame.png" width="100%" alt="FlashSearch results page with ranked results"></a>
 
 A search engine for a large news archive. It cleans and indexes the text, ranks results by relevance, and caches repeated queries so they return quickly. The live demo runs a smaller Wikipedia sample.
 
