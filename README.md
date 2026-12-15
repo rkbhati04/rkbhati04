@@ -1,8 +1,12 @@
 <div align="center">
 
+<kbd>&nbsp;🟢&nbsp; open to internships &nbsp;</kbd>
+
 # Rakesh Mali
 
-IT undergrad at IIIT Allahabad, class of 2028.
+<i>I build search and retrieval systems that can show their work.</i>
+
+<sub>IT undergrad at IIIT Allahabad, class of 2028.</sub>
 
 </div>
 
