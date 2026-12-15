@@ -1,26 +1,16 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Useful software, built in public — Rakesh Mali" width="100%">
+# Rakesh Mali
 
 <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&amp;weight=500&amp;size=21&amp;pause=1400&amp;color=0F7438&amp;center=true&amp;vCenter=true&amp;width=780&amp;height=44&amp;lines=search+%26+retrieval+systems;grounded+AI+that+cites+its+sources;full-stack+apps+shipped+in+public" alt="search &amp; retrieval systems · grounded AI that cites its sources · full-stack apps shipped in public">
 
-# Rakesh Mali
+IT undergrad at IIIT Allahabad, class of 2028.
 
-**IT undergrad at IIIT Allahabad. I build search tools, grounded AI and full-stack apps — then ship them in public.**
-
-<a href="mailto:rkbhat0105@gmail.com"><img src="https://img.shields.io/badge/Email-rkbhat0105%40gmail.com-0E1310?style=for-the-badge&amp;logo=gmail&amp;logoColor=B8F24A" alt="Email"></a>
-<a href="https://www.linkedin.com/in/rakesh-mali-6b9173306/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-<a href="https://github.com/rkbhati04"><img src="https://img.shields.io/badge/GitHub-rkbhati04-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-
-<br>
-
-<img src="https://img.shields.io/badge/IIIT%20ALLAHABAD-0E1310?style=flat-square" alt="IIIT Allahabad">
-<img src="https://img.shields.io/badge/CLASS%20OF%202028-0F7438?style=flat-square" alt="Class of 2028">
-<img src="https://img.shields.io/badge/OPEN%20TO%20INTERNSHIPS-B8F24A?style=flat-square" alt="Open to internships">
+[rkbhat0105@gmail.com](mailto:rkbhat0105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rakesh-mali-6b9173306/)
 
 </div>
 
-I like problems where the answer has to be **correct, fast, or both** — retrieval that cites its sources, search that returns in milliseconds, and tools people can actually use. Most of what I build starts as a small annoyance and ends up as a repo here.
+I like problems where the answer has to be **correct, fast, or both** — retrieval that cites its sources, search that returns in milliseconds, and tools people can actually use.
 
 ---
 
@@ -65,43 +55,43 @@ I like problems where the answer has to be **correct, fast, or both** — retrie
 
 ## 02 · Selected work
 
-### NexusRAG — grounded answers, with receipts
+### NexusRAG — ask your documents
 
 <a href="https://github.com/rkbhati04/NexusRAG"><img src="assets/nexusrag-frame.png" width="100%" alt="NexusRAG chat interface with document upload and agent mode"></a>
 
-Upload PDFs, DOCX or Markdown and get answers backed by **verified excerpts and page-level citations**. MMR retrieval keeps context diverse, and unsupported questions get an honest *"not enough information"* instead of a guess.
+Ask questions about your own PDFs, docs or notes and get answers with the exact passages and page numbers they came from. It finds the relevant parts of your files first, then answers from them — and says when the answer isn't there.
 
 `Python` `FastAPI` `LangChain` `ChromaDB` `React`
 
-**35% lower query latency** · **[Code ↗](https://github.com/rkbhati04/NexusRAG)**
+**[Code](https://github.com/rkbhati04/NexusRAG)**
 
-### TraceBack — lost things, found faster
+### TraceBack — lost and found
 
 <a href="https://trace-back-one.vercel.app/"><img src="assets/traceback-frame.png" width="100%" alt="TraceBack lost and found homepage"></a>
 
-A lost-and-found desk with JWT auth, admin claim review and direct-to-cloud image uploads. The public catalogue is pre-rendered, so browsing stays instant even while the API is asleep.
+A lost-and-found board for a campus. People post items they lost or found, claim them, and an admin approves the handover. Accounts, image uploads and claims are handled end to end.
 
 `React 19` `Spring Boot` `PostgreSQL` `Supabase` `JWT`
 
-**40% less server bandwidth** · **[Code ↗](https://github.com/rkbhati04/TraceBack)** · **[Live ↗](https://trace-back-one.vercel.app/)**
+**[Live](https://trace-back-one.vercel.app/) · [Code](https://github.com/rkbhati04/TraceBack)**
 
-### FlashSearch — full-text search that feels instant
+### FlashSearch — fast full-text search
 
-<a href="https://flashsearch.onrender.com/"><img src="assets/flashsearch-frame.png" width="100%" alt="FlashSearch results page with ranked TF-IDF results"></a>
+<a href="https://flashsearch.onrender.com/"><img src="assets/flashsearch-frame.png" width="100%" alt="FlashSearch results page with ranked results"></a>
 
-TF-IDF search across 120,000 AG News articles, with a spaCy pipeline, an inverted index for O(1) token lookups and an LRU cache for sub-millisecond repeats. The free-tier demo serves a small Wikipedia corpus instead of the full dataset.
+A search engine for a large news archive. It cleans and indexes the text, ranks results by relevance, and caches repeated queries so they return quickly. The live demo runs a smaller Wikipedia sample.
 
 `Python` `Flask` `spaCy` `TF-IDF` `Docker`
 
-**90% less latency than linear scans** · **[Code ↗](https://github.com/rkbhati04/Flashsearch)** · **[Live demo ↗](https://flashsearch.onrender.com/)** <sub>(free tier — first load may take a moment)</sub>
+**[Live demo](https://flashsearch.onrender.com/) · [Code](https://github.com/rkbhati04/Flashsearch)** <sub>(free tier — first load may take a moment)</sub>
 
 ---
 
 ## 03 · Open source
 
-<a href="https://github.com/networkx/networkx/pull/9122"><img src="https://img.shields.io/badge/MERGED-networkx%20%239122-B8F24A?style=for-the-badge&amp;logo=github&amp;logoColor=0E1310" alt="Merged: networkx #9122"></a>
+Fixed a bug in NetworkX's `find_negative_cycle` where a single-node negative self-loop was missed. Reported it with a reproduction and opened a fix, which was merged upstream.
 
-Found a bug in `find_negative_cycle` for a single-node negative self-loop, reported it with a reproduction in **[#9121](https://github.com/networkx/networkx/issues/9121)**, and opened the fix in **[#9122](https://github.com/networkx/networkx/pull/9122)**. It was merged on **Dec 15, 2026** — full suite green: **9,497 passed, 79 skipped, 741 xfailed**.
+**[Issue](https://github.com/networkx/networkx/issues/9121) · [Pull request](https://github.com/networkx/networkx/pull/9122)**
 
 ---
 
@@ -109,20 +99,19 @@ Found a bug in `find_negative_cycle` for a single-node negative self-loop, repor
 
 <div align="center">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api?username=rkbhati04&amp;show_icons=true&amp;hide=stars&amp;card_width=420&amp;hide_rank=true&amp;bg_color=F2EFE4&amp;title_color=0E1310&amp;text_color=3C443D&amp;icon_color=0F7438&amp;border_color=0E1310&amp;border_radius=16" alt="Rakesh's GitHub stats: commits, pull requests, issues and contributions">
-<img width="420" src="https://streak-stats.demolab.com/?user=rkbhati04&amp;background=F2EFE4&amp;border=0E1310&amp;stroke=0E1310&amp;ring=0F7438&amp;fire=0F7438&amp;currStreakNum=0E1310&amp;sideNums=0E1310&amp;currStreakLabel=0F7438&amp;sideLabels=5D655E&amp;dates=5D655E&amp;border_radius=16" alt="Rakesh's contribution streak">
+<img width="840" src="https://github-readme-stats.vercel.app/api?username=rkbhati04&amp;show_icons=true&amp;hide=stars&amp;hide_rank=true&amp;card_width=840&amp;bg_color=F2EFE4&amp;title_color=0E1310&amp;text_color=3C443D&amp;icon_color=0F7438&amp;border_color=0E1310&amp;border_radius=16" alt="Rakesh's GitHub stats: commits, pull requests, issues and contributions">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkbhati04&amp;layout=compact&amp;langs_count=8&amp;card_width=420&amp;bg_color=F2EFE4&amp;title_color=0E1310&amp;text_color=3C443D&amp;border_color=0E1310&amp;border_radius=16" alt="Most used languages: Python, JavaScript, Java, CSS, C++">
+<img width="840" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkbhati04&amp;layout=compact&amp;langs_count=8&amp;card_width=840&amp;bg_color=F2EFE4&amp;title_color=0E1310&amp;text_color=3C443D&amp;border_color=0E1310&amp;border_radius=16" alt="Most used languages: Python, JavaScript, Java, CSS, C++">
 
 </div>
 
-<sub>Pulled live from the GitHub API by <a href="https://github.com/anuraghazra/github-readme-stats">github-readme-stats</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a>.</sub>
+<sub>Pulled live from the GitHub API by github-readme-stats.</sub>
 
 ---
 
 ## 05 · More from the workshop
 
-- **[Encrypted DNS privacy study](https://github.com/rkbhati04/RM_project)** — DoH vs DoH/3 traffic analysis across **26,838 live queries**. `Python` `ML` `PCAP`
+- **[Encrypted DNS privacy study](https://github.com/rkbhati04/RM_project)** — DoH vs DoH/3 traffic analysis on real DNS queries. `Python` `ML` `PCAP`
 - **[PokerBots-IIITA](https://github.com/rkbhati04/PokerBots-IIITA)** — sandboxed poker-bot tournament with CI qualification. `Python` `GitHub Actions`
 - **[Sudoku Solver](https://github.com/rkbhati04/sudoku-solver)** — C++ backtracking solver bound to Python with pybind11. `C++` `Python` `pybind11`
 
@@ -130,12 +119,7 @@ Found a bug in `find_negative_cycle` for a single-node negative self-loop, repor
 
 <div align="center">
 
-**Currently:** building retrieval systems that can show their work.
-
-**Got a problem worth building?**<br>
-[rkbhat0105@gmail.com](mailto:rkbhat0105@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rakesh-mali-6b9173306/) · [GitHub](https://github.com/rkbhati04)
-
-<br>
+**Currently** building retrieval systems that can show their work. · **Open to internships.**
 
 <sub><a href="#rakesh-mali">↑ Back to top</a></sub>
 
