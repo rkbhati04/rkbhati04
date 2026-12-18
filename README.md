@@ -5,7 +5,7 @@
 <h1 align="center">Rakesh Mali</h1>
 
 <p align="center">
-  I build search engines and document tools that show where each answer comes from.<br>
+  Trying to think beyond syntax. <br>
   <sub>B.Tech in Information Technology · IIIT Allahabad · Class of 2028</sub>
 </p>
 
