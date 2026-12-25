@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img width="400" align="middle" src="https://github-readme-stats.vercel.app/api/?username=rkbhati04&amp;card_width=400&amp;bg_color=101714&amp;title_color=C1FA73&amp;text_color=E3EBE6&amp;icon_color=C1FA73&amp;hide_border=true&amp;border_radius=12&amp;show_icons=true&amp;hide=stars&amp;hide_rank=true&amp;custom_title=GitHub%20activity" alt="GitHub activity including commits, pull requests, issues and repositories contributed to">
+  <img width="400" align="middle" src="https://github-readme-stats.vercel.app/api/?username=rkbhati04&amp;card_width=400&amp;bg_color=101714&amp;title_color=C1FA73&amp;text_color=E3EBE6&amp;icon_color=C1FA73&amp;hide_border=true&amp;border_radius=12&amp;show_icons=true&amp;hide=stars&amp;hide_rank=true&amp;custom_title=GitHub%20activity&amp;v=2" alt="GitHub activity including commits, pull requests, issues and repositories contributed to">
   <img width="400" align="middle" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rkbhati04&amp;card_width=400&amp;bg_color=101714&amp;title_color=C1FA73&amp;text_color=E3EBE6&amp;icon_color=C1FA73&amp;hide_border=true&amp;border_radius=12&amp;layout=compact&amp;langs_count=6&amp;custom_title=Most%20used%20languages" alt="Most used languages in my public repositories">
 </p>
 
